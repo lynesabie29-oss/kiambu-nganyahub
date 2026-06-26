@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /uploads/
+
+Sitemap: https://yourdomain.com/sitemap.xml
